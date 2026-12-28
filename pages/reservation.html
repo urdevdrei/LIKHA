@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations | LIKHA</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-cream sticky-top">
+    <div class="container">
+        <a class="navbar-brand brand-name" href="../index.html">L I K H A</a>
+        <button class="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link active" href="reservation.html">Reservations</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link cart-link" href="cart.html"><i class="bi bi-bag"></i><span class="cart-count" id="cartCount">0</span></a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="page-hero">
+    <div class="container">
+        <p class="eyebrow">Save Yourself a Seat</p>
+        <h1>Make a <em>Reservation</em></h1>
+        <p>Planning a coffee date or a little catch-up? We'd love to have you.</p>
+    </div>
+</header>
+
+<main class="page-content">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <p class="eyebrow">Your Table Is Waiting</p>
+                <h2 class="page-title mb-4">A Good Cup Is Better <em>Together.</em></h2>
+                <p class="text-muted-custom" style="line-height:1.9">
+                    Let us know when you're planning to visit. Complete the reservation
+                    form and we'll show your request confirmation.
+                </p>
+
+                <div class="hours-card mt-4">
+                    <p class="eyebrow">Come Say Hello</p>
+                    <h3 class="page-title fs-3">Opening Hours</h3>
+                    <div class="hours-row"><span>Monday – Friday</span><strong>7 AM – 8 PM</strong></div>
+                    <div class="hours-row"><span>Saturday</span><strong>8 AM – 9 PM</strong></div>
+                    <div class="hours-row"><span>Sunday</span><strong>8 AM – 6 PM</strong></div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="page-card">
+                    <h2 class="page-title mb-4">Reservation Details</h2>
+
+                    <form id="reservationForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label" for="guestName">Full Name</label>
+                                <input class="form-control" id="guestName" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="guestEmail">Email Address</label>
+                                <input class="form-control" type="email" id="guestEmail" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="guestPhone">Phone Number</label>
+                                <input class="form-control" type="tel" id="guestPhone" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="guestCount">Number of Guests</label>
+                                <select class="form-select" id="guestCount" required>
+                                    <option value="">Select guests</option>
+                                    <option>1 Guest</option>
+                                    <option>2 Guests</option>
+                                    <option>3 Guests</option>
+                                    <option>4 Guests</option>
+                                    <option>5 Guests</option>
+                                    <option>6 or more Guests</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="reservationDate">Date</label>
+                                <input class="form-control" type="date" id="reservationDate" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="reservationTime">Time</label>
+                                <input class="form-control" type="time" id="reservationTime" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label" for="reservationNotes">Special Requests</label>
+                                <textarea class="form-control" id="reservationNotes" rows="3" placeholder="Tell us if you have any special requests."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-coffee w-100" type="submit">Request Reservation</button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <div id="reservationMessage" class="mt-3" aria-live="polite"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <a class="navbar-brand brand-name text-light" href="../index.html">L I K H A</a>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> L I K H A. All rights reserved.</span>
+            <span>Made for coffee lovers.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+<script>
+const dateInput = document.getElementById("reservationDate");
+const today = new Date();
+const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+    .toISOString().split("T")[0];
+dateInput.min = localToday;
+
+document.getElementById("reservationForm").addEventListener("submit", event => {
+    event.preventDefault();
+
+    document.getElementById("reservationMessage").innerHTML = `
+        <div class="alert alert-success">
+            Thank you, ${document.getElementById("guestName").value}!
+            Your reservation request has been recorded in this demo.
+            Please contact LIKHA directly to confirm your table.
+        </div>
+    `;
+
+    event.target.reset();
+    dateInput.min = localToday;
+});
+</script>
+</body>
+</html>

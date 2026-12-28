@@ -1,0 +1,730 @@
+
+/* 
+   LIKHA - MAIN STYLESHEET
+*/
+
+/* COLOR VARIABLES */
+
+:root {
+    --espresso: #3B2418;
+    --mocha: #70452D;
+    --caramel: #B58B65;
+    --cream: #E9DDC9;
+    --ivory: #F8F5EF;
+
+    --ink: #2e211a;
+    --muted: #796c61;
+}
+
+
+/* GENERAL STYLES */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: var(--ink);
+    background: var(--ivory);
+}
+
+
+/* TYPOGRAPHY */
+
+h1,
+h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--espresso);
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+h1 em,
+h2 em {
+    color: var(--caramel);
+    font-weight: 600;
+}
+
+.eyebrow {
+    color: var(--caramel);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+
+/* 
+   NAVBAR
+ */
+
+.bg-cream {
+    background: rgba(248, 245, 239, 0.96);
+}
+
+.navbar {
+    padding: 17px 0;
+    border-bottom: 1px solid rgba(59, 36, 24, 0.09);
+}
+
+.brand-name {
+    color: var(--espresso);
+    font-family: "Playfair Display", serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.brand-name span {
+    color: var(--caramel);
+}
+
+.nav-link {
+    color: var(--espresso);
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--caramel);
+}
+
+.cart-link {
+    position: relative;
+    font-size: 1.15rem;
+}
+
+.cart-count {
+    position: absolute;
+    top: 0;
+    right: -7px;
+
+    background: var(--caramel);
+    color: white;
+
+    font-size: 0.62rem;
+
+    width: 16px;
+    height: 16px;
+
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+}
+
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.btn {
+    border-radius: 3px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 12px 20px;
+}
+
+.btn-coffee {
+    background: var(--espresso);
+    color: white;
+    border: 1px solid var(--espresso);
+}
+
+.btn-coffee:hover {
+    background: var(--mocha);
+    border-color: var(--mocha);
+    color: white;
+}
+
+.btn-cream {
+    background: var(--cream);
+    color: var(--espresso);
+    border: 1px solid var(--cream);
+}
+
+.btn-cream:hover {
+    background: white;
+    border-color: white;
+    color: var(--espresso);
+}
+
+.btn-outline-light:hover {
+    color: var(--espresso);
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero-section {
+    min-height: 615px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 22, 15, 0.86) 0%,
+            rgba(35, 22, 15, 0.62) 42%,
+            rgba(35, 22, 15, 0.08) 100%
+        ),
+        url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=90")
+        center / cover no-repeat;
+}
+
+.hero-content {
+    max-width: 560px;
+    padding: 100px 0;
+}
+
+.hero-section .eyebrow {
+    color: var(--cream);
+}
+
+.hero-section h1 {
+    color: white;
+    font-size: clamp(3.4rem, 4vw, 5.7rem);
+    line-height: 0.99;
+    margin-bottom: 22px;
+}
+
+.hero-copy {
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 420px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.hero-note {
+    position: absolute;
+
+    right: max(4vw, calc((100vw - 1140px) / 2));
+    bottom: 32px;
+
+    font-size: 0.76rem;
+    letter-spacing: 0.5px;
+
+    color: white;
+}
+
+.hero-note i {
+    color: var(--cream);
+    margin-right: 8px;
+}
+
+
+/* =====================================
+   INTRODUCTION SECTION
+===================================== */
+
+.intro-strip {
+    background: var(--cream);
+    padding: 28px 0;
+}
+
+.intro-strip .eyebrow {
+    margin: 0;
+    color: var(--mocha);
+}
+
+.intro-text {
+    font-family: "Playfair Display", serif;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   GENERAL SECTION SPACING
+===================================== */
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.section-heading h2,
+.section-padding h2,
+.best-sellers h2,
+.hours-card h2,
+.cta-section h2 {
+    font-size: clamp(2.3rem, 4vw, 3.2rem);
+    line-height: 1.08;
+}
+
+.text-link {
+    color: var(--espresso);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.84rem;
+
+    border-bottom: 1px solid var(--caramel);
+    padding-bottom: 5px;
+}
+
+.text-link:hover {
+    color: var(--caramel);
+}
+
+
+/* =====================================
+   PRODUCT CARDS
+===================================== */
+
+.product-card {
+    height: 100%;
+
+    background: white;
+
+    border: 1px solid rgba(59, 36, 24, 0.09);
+
+    box-shadow: 0 8px 24px rgba(59, 36, 24, 0.06);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 14px 30px rgba(59, 36, 24, 0.12);
+}
+
+.product-image {
+    height: 220px;
+
+    position: relative;
+    overflow: hidden;
+
+    background: var(--cream);
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-tag {
+    position: absolute;
+
+    top: 12px;
+    left: 12px;
+
+    background: var(--cream);
+    color: var(--espresso);
+
+    font-size: 0.65rem;
+    font-weight: 700;
+
+    padding: 6px 9px;
+}
+
+.product-info {
+    padding: 17px;
+}
+
+.product-info h3 {
+    font-size: 0.94rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.price {
+    color: var(--mocha);
+    font-size: 0.85rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.product-info p {
+    color: var(--muted);
+
+    font-size: 0.76rem;
+    line-height: 1.5;
+
+    min-height: 36px;
+
+    margin: 10px 0 14px;
+}
+
+.btn-add {
+    width: 100%;
+
+    border: 1px solid rgba(59, 36, 24, 0.2);
+
+    background: transparent;
+    color: var(--espresso);
+
+    padding: 8px;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    transition: 0.2s;
+}
+
+.btn-add:hover {
+    background: var(--espresso);
+    color: white;
+    border-color: var(--espresso);
+}
+
+
+/* =====================================
+   BEST SELLERS SECTION
+===================================== */
+
+.best-sellers {
+    padding: 20px 0 90px;
+}
+
+.best-sellers .container {
+    background: var(--cream);
+}
+
+.best-sellers-image {
+    min-height: 390px;
+
+    background:
+        url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1100&q=85")
+        center / cover;
+}
+
+.best-sellers-copy {
+    padding: clamp(35px, 6vw, 75px);
+}
+
+.best-sellers-copy > p:not(.eyebrow) {
+    color: var(--muted);
+
+    max-width: 390px;
+
+    line-height: 1.8;
+
+    margin: 22px 0 26px;
+}
+
+
+/* TESTIMONIAL SECTION */
+
+.testimonial-card {
+    background: white;
+
+    border: 1px solid rgba(59, 36, 24, 0.08);
+
+    padding: 30px;
+
+    box-shadow: 0 8px 24px rgba(59, 36, 24, 0.05);
+}
+
+.stars {
+    color: var(--caramel);
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.testimonial-card blockquote {
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.25rem;
+    line-height: 1.6;
+
+    margin-bottom: 24px;
+}
+
+.reviewer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reviewer-avatar {
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--cream);
+    color: var(--espresso);
+
+    font-family: "Playfair Display", serif;
+    font-size: 1.2rem;
+}
+
+.reviewer strong,
+.reviewer small {
+    display: block;
+}
+
+.reviewer strong {
+    font-size: 0.82rem;
+}
+
+.reviewer small {
+    color: var(--muted);
+    font-size: 0.72rem;
+    margin-top: 3px;
+}
+
+
+/* OPENING HOURS */
+
+.hours-card {
+    background: #f0e8dc;
+    padding: 34px;
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid rgba(59, 36, 24, 0.13);
+
+    font-size: 0.78rem;
+}
+
+.hours-row span {
+    color: var(--muted);
+}
+
+.hours-row strong {
+    color: var(--espresso);
+    text-align: right;
+}
+
+.hours-card hr {
+    border-color: rgba(59, 36, 24, 0.2);
+    margin: 24px 0;
+}
+
+.hours-card > p:not(.eyebrow) {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.hours-card > p i {
+    color: var(--mocha);
+}
+
+
+/* CALL TO ACTION */
+
+.cta-section {
+    padding: 85px 0;
+
+    background: var(--espresso);
+    color: white;
+}
+
+.cta-section h2 {
+    color: white;
+    font-size: clamp(2.7rem, 5vw, 4rem);
+}
+
+.cta-section .eyebrow {
+    color: var(--cream);
+}
+
+
+/* FOOTER */
+
+.site-footer {
+    background: #281910;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    padding: 60px 0 20px;
+}
+
+.site-footer .brand-name {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.footer-description {
+    font-size: 0.82rem;
+    line-height: 1.8;
+}
+
+.site-footer h6 {
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.site-footer .col-6 a,
+.site-footer .col-lg-2 a {
+    display: block;
+
+    color: rgba(255, 255, 255, 0.65);
+
+    text-decoration: none;
+
+    font-size: 0.78rem;
+
+    margin-bottom: 12px;
+}
+
+.site-footer a:hover {
+    color: var(--cream);
+}
+
+.social-links {
+    display: flex;
+    gap: 17px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 1.1rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+
+    margin-top: 40px;
+    padding-top: 18px;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+
+    font-size: 0.7rem;
+}
+
+
+/* =====================================
+   CART TOAST NOTIFICATION
+===================================== */
+
+.toast {
+    background: var(--espresso);
+    color: white;
+}
+
+.toast .btn-close {
+    filter: invert(1);
+}
+
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 991.98px) {
+
+    .navbar-nav {
+        padding: 16px 0 6px;
+        align-items: stretch !important;
+    }
+
+    .hero-section {
+        min-height: 540px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding: 85px 0;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 575.98px) {
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .hero-section {
+        min-height: 540px;
+        background-position: 58% center;
+    }
+
+    .hero-section h1 {
+        font-size: 3.4rem;
+    }
+
+    .hero-note {
+        left: 24px;
+        right: auto;
+        bottom: 22px;
+    }
+
+    .product-image {
+        height: 145px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 0.8rem;
+    }
+
+    .product-info p {
+        font-size: 0.7rem;
+        min-height: 52px;
+    }
+
+    .price {
+        font-size: 0.75rem;
+    }
+
+    .best-sellers-image {
+        min-height: 260px;
+    }
+
+    .hours-card {
+        padding: 25px 20px;
+    }
+
+    .hours-row {
+        font-size: 0.7rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+}
+
+

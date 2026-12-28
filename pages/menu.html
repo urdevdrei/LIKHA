@@ -1,0 +1,456 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | LIKHA</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-cream sticky-top">
+    <div class="container">
+        <a class="navbar-brand brand-name" href="../index.html">L I K H A</a>
+
+        <button class="navbar-toggler border-0"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="menu.html">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="reservation.html">Reservations</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link cart-link" href="cart.html">
+                        <i class="bi bi-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="cart.html" class="btn btn-coffee btn-sm">View Order</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-hero">
+    <div class="container">
+        <p class="eyebrow">Made With Care</p>
+        <h1>Our <em>Menu</em></h1>
+        <p>
+            From handcrafted coffee to freshly baked treats,
+            find something made for your moment.
+        </p>
+    </div>
+</header>
+
+<!-- MENU CONTENT -->
+<main class="page-content">
+    <div class="container">
+
+        <!-- MENU FILTERS -->
+        <div class="menu-filter">
+            <button class="filter-btn active" data-filter="all">All Items</button>
+            <button class="filter-btn" data-filter="coffee">Coffee</button>
+            <button class="filter-btn" data-filter="noncoffee">Non-Coffee</button>
+            <button class="filter-btn" data-filter="pastry">Pastries</button>
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="row g-4" id="menuProducts">
+
+            <!-- CARAMEL MACCHIATO -->
+            <div class="col-6 col-lg-3 menu-item" data-category="coffee">
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=85"
+                            alt="Caramel Macchiato"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="d-flex justify-content-between gap-2">
+                            <h3>Caramel Macchiato</h3>
+                            <span class="price">₱160</span>
+                        </div>
+
+                        <p>Espresso, silky milk, and a touch of caramel.</p>
+
+                        <button class="btn-add"
+                                data-product="Caramel Macchiato"
+                                data-price="160">
+                            <i class="bi bi-plus"></i> Add to Order
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- ICED LATTE -->
+            <div class="col-6 col-lg-3 menu-item" data-category="coffee">
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=85"
+                            alt="Iced Latte"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="d-flex justify-content-between gap-2">
+                            <h3>Iced Latte</h3>
+                            <span class="price">₱145</span>
+                        </div>
+
+                        <p>Chilled espresso blended with fresh milk.</p>
+
+                        <button class="btn-add"
+                                data-product="Iced Latte"
+                                data-price="145">
+                            <i class="bi bi-plus"></i> Add to Order
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- ARTISAN ESPRESSO -->
+            <div class="col-6 col-lg-3 menu-item" data-category="coffee">
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=85"
+                            alt="Artisan Espresso"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="d-flex justify-content-between gap-2">
+                            <h3>Artisan Espresso</h3>
+                            <span class="price">₱130</span>
+                        </div>
+
+                        <p>A balanced, rich shot with a smooth finish.</p>
+
+                        <button class="btn-add"
+                                data-product="Artisan Espresso"
+                                data-price="130">
+                            <i class="bi bi-plus"></i> Add to Order
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- BUTTER CROISSANT -->
+            <div class="col-6 col-lg-3 menu-item" data-category="pastry">
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85"
+                            alt="Butter Croissant"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="d-flex justify-content-between gap-2">
+                            <h3>Butter Croissant</h3>
+                            <span class="price">₱95</span>
+                        </div>
+
+                        <p>Flaky, golden layers baked every morning.</p>
+
+                        <button class="btn-add"
+                                data-product="Butter Croissant"
+                                data-price="95">
+                            <i class="bi bi-plus"></i> Add to Order
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- ICED MATCHA -->
+            <div class="col-6 col-lg-3 menu-item" data-category="noncoffee">
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1767179379275-5877c393ae60?auto=format&fit=crop&w=700&q=85"
+                            alt="Iced Matcha"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="d-flex justify-content-between gap-2">
+                            <h3>Iced Matcha</h3>
+                            <span class="price">₱150</span>
+                        </div>
+
+                        <p>Earthy matcha mixed with creamy milk.</p>
+
+                        <button class="btn-add"
+                                data-product="Iced Matcha"
+                                data-price="150">
+                            <i class="bi bi-plus"></i> Add to Order
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- STRAWBERRY MILK -->
+            <div class="col-6 col-lg-3 menu-item" data-category="noncoffee">
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=85"
+                            alt="Strawberry Milk"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="d-flex justify-content-between gap-2">
+                            <h3>Strawberry Milk</h3>
+                            <span class="price">₱140</span>
+                        </div>
+
+                        <p>Sweet strawberry blended with fresh milk.</p>
+
+                        <button class="btn-add"
+                                data-product="Strawberry Milk"
+                                data-price="140">
+                            <i class="bi bi-plus"></i> Add to Order
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- CINNAMON ROLL -->
+            <div class="col-6 col-lg-3 menu-item" data-category="pastry">
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85"
+                            alt="Cinnamon Roll"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="d-flex justify-content-between gap-2">
+                            <h3>Cinnamon Roll</h3>
+                            <span class="price">₱110</span>
+                        </div>
+
+                        <p>Soft pastry with cinnamon and sweet glaze.</p>
+
+                        <button class="btn-add"
+                                data-product="Cinnamon Roll"
+                                data-price="110">
+                            <i class="bi bi-plus"></i> Add to Order
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- CHOCOLATE MUFFIN -->
+            <div class="col-6 col-lg-3 menu-item" data-category="pastry">
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1647617586876-f11203bac104?auto=format&fit=crop&w=700&q=85"
+                            alt="Chocolate Muffin"
+                            loading="lazy">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="d-flex justify-content-between gap-2">
+                            <h3>Chocolate Muffin</h3>
+                            <span class="price">₱100</span>
+                        </div>
+
+                        <p>Rich chocolate muffin, baked fresh daily.</p>
+
+                        <button class="btn-add"
+                                data-product="Chocolate Muffin"
+                                data-price="100">
+                            <i class="bi bi-plus"></i> Add to Order
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <div class="col-lg-5">
+                <a class="navbar-brand brand-name text-light" href="../index.html">
+                    L I K H A
+                </a>
+
+                <p class="footer-description">
+                    Crafted with passion, served with care.<br>
+                    Your everyday coffee, made special.
+                </p>
+            </div>
+
+            <div class="col-6 col-lg-2">
+                <h6>Explore</h6>
+                <a href="menu.html">Our Menu</a>
+                <a href="about.html">Our Story</a>
+                <a href="reservation.html">Reservations</a>
+            </div>
+
+            <div class="col-6 col-lg-2">
+                <h6>Say Hello</h6>
+                <a href="contact.html">Contact Us</a>
+                <a href="../index.html">Home</a>
+            </div>
+
+            <div class="col-lg-3">
+                <h6>Follow Along</h6>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        <i class="bi bi-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>
+                © <span id="year"></span> L I K H A. All rights reserved.
+            </span>
+
+            <span>Made for coffee lovers.</span>
+        </div>
+
+    </div>
+</footer>
+
+<!-- CART TOAST -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast border-0" role="status">
+
+        <div class="d-flex">
+            <div class="toast-body">
+                <i class="bi bi-check-circle-fill me-2"></i>
+                <span id="toastMessage">Added to your order.</span>
+            </div>
+
+            <button
+                type="button"
+                class="btn-close me-2 m-auto"
+                data-bs-dismiss="toast"
+                aria-label="Close">
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+
+<script>
+    // MENU FILTER
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const menuItems = document.querySelectorAll(".menu-item");
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+
+            const filter = button.dataset.filter;
+
+            filterButtons.forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            menuItems.forEach(item => {
+
+                item.style.display =
+                    filter === "all" ||
+                    item.dataset.category === filter
+                    ? ""
+                    : "none";
+
+            });
+
+        });
+    });
+
+    // FOOTER YEAR
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>

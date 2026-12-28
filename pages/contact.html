@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | LIKHA</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-cream sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand brand-name" href="../index.html">
+            L I K H A
+        </a>
+
+        <button class="navbar-toggler border-0"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="reservation.html">Reservations</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link cart-link" href="cart.html">
+                        <i class="bi bi-bag"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-hero">
+    <div class="container">
+
+        <p class="eyebrow">We'd Love to Hear From You</p>
+
+        <h1>Get in <em>Touch</em></h1>
+
+        <p>
+            Questions, feedback, or just want to say hello?
+            Send us a message.
+        </p>
+
+    </div>
+</header>
+
+<!-- CONTACT CONTENT -->
+<main class="page-content">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="col-lg-4">
+
+                <div class="contact-info mb-3">
+                    <i class="bi bi-geo-alt"></i>
+                    <h3 class="h5 mt-3">Visit Us</h3>
+                    <p class="text-muted-custom mb-0">
+                        123 Coffee Street, Your City
+                    </p>
+                </div>
+
+                <div class="contact-info mb-3">
+                    <i class="bi bi-telephone"></i>
+                    <h3 class="h5 mt-3">Call Us</h3>
+                    <p class="text-muted-custom mb-0">
+                        +63 912 345 6789
+                    </p>
+                </div>
+
+                <div class="contact-info">
+                    <i class="bi bi-envelope"></i>
+                    <h3 class="h5 mt-3">Email Us</h3>
+                    <p class="text-muted-custom mb-0">
+                        hello@likhacoffee.com
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="col-lg-8">
+
+                <div class="page-card">
+
+                    <p class="eyebrow">Send a Message</p>
+
+                    <h2 class="page-title mb-4">
+                        Let's Talk <em>Coffee.</em>
+                    </h2>
+
+                    <form id="contactForm">
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label class="form-label" for="contactName">
+                                    Your Name
+                                </label>
+
+                                <input
+                                    class="form-control"
+                                    type="text"
+                                    id="contactName"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    maxlength="100"
+                                    required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label" for="contactEmail">
+                                    Email Address
+                                </label>
+
+                                <input
+                                    class="form-control"
+                                    type="email"
+                                    id="contactEmail"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    maxlength="150"
+                                    required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label" for="contactSubject">
+                                    Subject
+                                </label>
+
+                                <input
+                                    class="form-control"
+                                    type="text"
+                                    id="contactSubject"
+                                    name="subject"
+                                    placeholder="What is your message about?"
+                                    maxlength="150"
+                                    required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label" for="contactMessage">
+                                    Message
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="contactMessage"
+                                    name="message"
+                                    rows="6"
+                                    maxlength="2000"
+                                    placeholder="Write your message here..."
+                                    required></textarea>
+                            </div>
+
+                            <div class="col-12">
+
+                                <button
+                                    class="btn btn-coffee"
+                                    type="submit">
+
+                                    Send Message
+                                    <i class="bi bi-send ms-2"></i>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                    <div
+                        id="contactFeedback"
+                        class="mt-3"
+                        aria-live="polite">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="container">
+
+        <a class="navbar-brand brand-name text-light"
+           href="../index.html">
+            L I K H A
+        </a>
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="year"></span> L I K H A.
+                All rights reserved.
+            </span>
+
+            <span>Made for coffee lovers.</span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="../js/main.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Automatically update footer year
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+
+    const contactForm = document.getElementById("contactForm");
+    const feedback = document.getElementById("contactFeedback");
+
+    contactForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        if (!contactForm.checkValidity()) {
+            contactForm.reportValidity();
+            return;
+        }
+
+        // Get form values
+        const contactData = {
+            id: Date.now(),
+            name: document.getElementById("contactName").value.trim(),
+            email: document.getElementById("contactEmail").value.trim(),
+            subject: document.getElementById("contactSubject").value.trim(),
+            message: document.getElementById("contactMessage").value.trim(),
+            date: new Date().toISOString()
+        };
+
+        if (!contactData.name ||
+            !contactData.email ||
+            !contactData.subject ||
+            !contactData.message) {
+
+            feedback.textContent = "Please complete all fields.";
+            return;
+        }
+
+        // Save message to LocalStorage
+        try {
+            const savedMessages = JSON.parse(
+                localStorage.getItem("likhaMessages") || "[]"
+            );
+
+            if (!Array.isArray(savedMessages)) {
+                throw new Error("Invalid saved messages.");
+            }
+
+            savedMessages.push(contactData);
+
+            localStorage.setItem(
+                "likhaMessages",
+                JSON.stringify(savedMessages)
+            );
+
+            // Show success message
+            const alert = document.createElement("div");
+            alert.className = "alert alert-success";
+            alert.textContent =
+                "Thank you for reaching out! Your message has been saved successfully.";
+
+            feedback.replaceChildren(alert);
+
+            contactForm.reset();
+
+        } catch (error) {
+
+            const alert = document.createElement("div");
+            alert.className = "alert alert-danger";
+            alert.textContent =
+                "Sorry, your message could not be saved. Please try again.";
+
+            feedback.replaceChildren(alert);
+
+            console.error("Contact form error:", error);
+        }
+
+    });
+
+});
+</script>
+
+</body>
+</html>
